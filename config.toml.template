@@ -41,6 +41,7 @@ archive_snapshot_sources = ["https://v2-mainnet-archive.l1x.foundation/"]
 archive_public_key = "03aa7c205ddb5048408f48de46002c171a712613058c8ee12c73aeeed5ae016f2b"  # public key of archive node
 snapshot_time_interval = 28800  # interval in seconds. Archive node uses this to create snapshot
 disable_snapshot = false
+headers_only_sync = true  # store block headers only: no transaction execution, no state, no snapshot. Must stay above the first [section] header or it is not read.
 rpc_disable_estimate_fee = false
 db_type = 1
 

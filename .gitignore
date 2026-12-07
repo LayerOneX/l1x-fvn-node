@@ -1,3 +1,4 @@
 config.toml
 docker/docker-compose.yml
 l1x-db
+chain_data
